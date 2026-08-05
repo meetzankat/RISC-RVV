@@ -314,6 +314,3 @@ The implementation demonstrates relatively low overall power consumption.
 - High-Performance Computing
 
 ---
-## License
-
-This repository is intended for educational and research purposes.
