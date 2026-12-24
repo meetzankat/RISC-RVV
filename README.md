@@ -1,3 +1,5 @@
+📄 **[Read the full project report](https://docs.google.com/document/d/13WGg8GyftbWtEWgkR47qhOn9tOPw5KScFVIbqqitPjQ/edit?usp=sharing)**
+
 # RISC-RVV: RISC-V Vector Extension for AI
 
 Project developed as part of research and implementation of the **RISC-V Vector Extension (RVV)** for AI acceleration.
